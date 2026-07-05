@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (Sensitive API Keys)
+.env
+app/.env
+
+# Editor / IDE Config
+.idea/
+.vscode/
+*.iml
+
+# Local log files
+*.log
